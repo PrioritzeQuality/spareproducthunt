@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+
+# Playwright reports
+playwright-report/
+test-results/
+blob-report/
+
+# Videos and traces
+*.webm
+*.zip
+*.trace
+
+# Coverage
+coverage/
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
